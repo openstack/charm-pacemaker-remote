@@ -8,8 +8,7 @@ docs: https://discourse.charmhub.io/t/pacemaker-remote-docs-index/11217
 tags:
 - openstack
 series:
-- jammy
-- mantic
+- noble
 requires:
   juju-info:
     interface: juju-info

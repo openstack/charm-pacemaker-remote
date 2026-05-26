@@ -1,34 +1,22 @@
 - project:
     templates:
-      - charm-unit-jobs-py310
+      - charm-unit-jobs-py312
     check:
       jobs:
-      - jammy-basic
-      - mantic-basic:
-          voting: false
+      - noble-basic
     vars:
       needs_charm_build: true
       charm_build_name: pacemaker-remote
       build_type: charmcraft
-      charmcraft_channel: 2.x/stable
+      charmcraft_channel: 3.x/stable
 
 - job:
-    name: jammy-basic
+    name: noble-basic
     parent: func-target
     dependencies:
       - osci-lint
-      - name: tox-py310
+      - name: tox-py312
         soft: true
       - charm-build
     vars:
-      tox_extra_args: '-- jammy-basic'
-- job:
-    name: mantic-basic
-    parent: func-target
-    dependencies:
-      - osci-lint
-      - name: tox-py310
-        soft: true
-      - charm-build
-    vars:
-      tox_extra_args: '-- mantic-basic'
+      tox_extra_args: '-- noble-basic'

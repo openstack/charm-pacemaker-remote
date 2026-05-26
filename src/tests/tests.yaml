@@ -7,13 +7,13 @@ configure:
   - zaza.charm_tests.noop.setup.basic_setup
 
 gate_bundles:
-  - jammy-basic
+  - noble-basic
 
 smoke_bundles:
-  - jammy-basic
+  - noble-basic
 
 dev_bundles:
-  - jammy-basic
+  - noble-basic
   - mantic-basic
 
 target_deploy_status:
@@ -26,8 +26,4 @@ target_deploy_status:
     workload-status-message-prefix: ''
 
 tests_options:
-  force_deploy:
-    # NOTE(lourot): cs:ubuntu doesn't support hirsute+ officially in its
-    # metadata:
-    - jammy-basic
-    - mantic-basic
+  force_deploy: {}
