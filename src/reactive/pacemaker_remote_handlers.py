@@ -23,7 +23,8 @@ import charmhelpers.core.host as ch_host
 
 COROSYNC_DIR = '/etc/corosync'
 SERVICES = ['pacemaker_remote', 'pcsd']
-PACKAGES = ['pacemaker-remote', 'pcs', 'resource-agents', 'corosync']
+PACKAGES = ['pacemaker-remote', 'pcs', 'resource-agents-base',
+            'resource-agents-extra', 'corosync']
 PACEMAKER_KEY = '/etc/pacemaker/authkey'
 
 

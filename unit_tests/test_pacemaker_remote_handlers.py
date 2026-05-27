@@ -98,7 +98,8 @@ class TestPAcemakerRemoteHandlers(unittest.TestCase):
         self.patch(handlers.fetch, 'apt_install')
         handlers.install_packages()
         self.apt_install.assert_called_once_with(
-            ['pacemaker-remote', 'pcs', 'resource-agents', 'corosync'],
+            ['pacemaker-remote', 'pcs', 'resource-agents-base',
+             'resource-agents-extra', 'corosync'],
             fatal=True)
         status_calls = [
             mock.call('maintenance', 'Installing packages'),
