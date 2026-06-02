@@ -1,0 +1,154 @@
+{
+  "locks": [
+    {
+      "type": "layer",
+      "item": "layer:options",
+      "url": "https://github.com/juju-solutions/layer-options.git",
+      "vcs": null,
+      "branch": "fcdcea4e5de3e1556c24e6704607862d0ba00a56",
+      "commit": "fcdcea4e5de3e1556c24e6704607862d0ba00a56"
+    },
+    {
+      "type": "layer",
+      "item": "layer:basic",
+      "url": "https://github.com/juju-solutions/layer-basic.git",
+      "vcs": null,
+      "branch": "7852b1138cff6c34d483479269e7682c687798e5",
+      "commit": "7852b1138cff6c34d483479269e7682c687798e5"
+    },
+    {
+      "type": "layer",
+      "item": "pacemaker-remote",
+      "url": null,
+      "vcs": null,
+      "branch": null,
+      "commit": ""
+    },
+    {
+      "type": "layer",
+      "item": "interface:pacemaker-remote",
+      "url": "https://github.com/openstack/charm-interface-pacemaker-remote.git",
+      "vcs": null,
+      "branch": "87dc3baa2145286ac5372a01bf9e260f257d3673",
+      "commit": "87dc3baa2145286ac5372a01bf9e260f257d3673"
+    },
+    {
+      "type": "python_module",
+      "package": "charms.openstack",
+      "url": "git+https://github.com/openstack/charms.openstack.git",
+      "branch": "stable/caracal",
+      "version": "bd5a9552498d65ebd28809564e672e40b2d0ea95",
+      "vcs": "git"
+    },
+    {
+      "type": "python_module",
+      "package": "charms.reactive",
+      "vcs": null,
+      "version": "1.5.3"
+    },
+    {
+      "type": "python_module",
+      "package": "packaging",
+      "vcs": null,
+      "version": "26.2"
+    },
+    {
+      "type": "python_module",
+      "package": "setuptools",
+      "vcs": null,
+      "version": "68.2.2"
+    },
+    {
+      "type": "python_module",
+      "package": "pip",
+      "vcs": null,
+      "version": "22.0.4"
+    },
+    {
+      "type": "python_module",
+      "package": "Cython",
+      "vcs": null,
+      "version": "0.29.37"
+    },
+    {
+      "type": "python_module",
+      "package": "setuptools_scm",
+      "vcs": null,
+      "version": "10.0.5"
+    },
+    {
+      "type": "python_module",
+      "package": "vcs_versioning",
+      "vcs": null,
+      "version": "1.1.1"
+    },
+    {
+      "type": "python_module",
+      "package": "netaddr",
+      "vcs": null,
+      "version": "0.7.19"
+    },
+    {
+      "type": "python_module",
+      "package": "pyyaml",
+      "vcs": null,
+      "version": "6.0.3"
+    },
+    {
+      "type": "python_module",
+      "package": "looseversion",
+      "vcs": null,
+      "version": "1.3.0"
+    },
+    {
+      "type": "python_module",
+      "package": "flit_scm",
+      "vcs": null,
+      "version": "1.7.0"
+    },
+    {
+      "type": "python_module",
+      "package": "MarkupSafe",
+      "vcs": null,
+      "version": "2.1.5"
+    },
+    {
+      "type": "python_module",
+      "package": "wheel",
+      "vcs": null,
+      "version": "0.47.0"
+    },
+    {
+      "type": "python_module",
+      "package": "charmhelpers",
+      "url": "git+https://github.com/juju/charm-helpers.git",
+      "branch": "stable/caracal",
+      "version": "5ccef7c6bdeab43647d182e5bb04f5a495ec0a51",
+      "vcs": "git"
+    },
+    {
+      "type": "python_module",
+      "package": "pyaml",
+      "vcs": null,
+      "version": "21.10.1"
+    },
+    {
+      "type": "python_module",
+      "package": "flit_core",
+      "vcs": null,
+      "version": "3.12.0"
+    },
+    {
+      "type": "python_module",
+      "package": "pbr",
+      "vcs": null,
+      "version": "7.0.3"
+    },
+    {
+      "type": "python_module",
+      "package": "jinja2",
+      "vcs": null,
+      "version": "3.1.6"
+    }
+  ]
+}
