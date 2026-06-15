@@ -17,7 +17,7 @@ applications:
     channel: latest/edge
 
   compute:
-    charm: cs:ubuntu
+    charm: ch:ubuntu
     channel: latest/edge
     num_units: 1
 
