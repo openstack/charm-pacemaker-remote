@@ -28,7 +28,7 @@ netifaces        # vault
 psycopg2-binary  # vault
 tenacity         # vault
 pbr==7.0.3       # vault
-cryptography<3.4 # vault, keystone-saml-mellon
+cryptography<48.1 # vault, keystone-saml-mellon
 lxml             # keystone-saml-mellon
 hvac             # vault, barbican-vault
 psutil           # cinder-lvm
